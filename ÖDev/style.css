@@ -1,0 +1,327 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+.ustcubuk {
+    background-color: #000 !important;
+}
+.sepetLogo {
+    height: 50px;
+}
+.patates a {
+    color: #fff !important;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    line-height: 60px;
+}
+.patates a:hover {
+    color: #f0a500 !important;
+}
+.projeKutu {
+    overflow: hidden;
+    height: 350px;
+}
+.projeResim {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+.projeKutu:hover .projeResim {
+    transform: scale(1.08);
+}
+
+.kahraman {
+    background-image: url(images/front-page-header.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    position: relative;
+}
+
+.ortaMetin {
+    position: relative;
+    max-width: 720px;
+}
+.turuncuYazi {
+    color: #f0a500;
+}
+.sariDugme {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+.beyazCerceve {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-radius: 3px;
+}
+
+.bolumYazisi {
+    letter-spacing: 2px;
+    position: relative;
+    padding-bottom: 18px;
+}
+
+.karuselFoto {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border: 5px solid #fff;
+}
+.karuselMetin {
+    max-width: 900px;
+    padding-left: 30px;
+    padding-right: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    margin-bottom: 0;
+}
+.karuselYazi {
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.8;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 0;
+}
+.karuselIsim {
+    color: #fff;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-top: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    display: inline-block;
+}
+.karuselNoktalar {
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+.karuselNoktalar li {
+    background-color: transparent;
+    border: 2px solid #fff;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.karuselNoktalar li.active {
+    background-color: #fff;
+}
+
+.cerceveli {
+    overflow: hidden;
+}
+.cerceveli .card-img {
+    display: block;
+    width: 100%;
+}
+
+.buyutecikat {
+    background: rgba(240, 165, 0, 0.75);
+    opacity: 0;
+}
+.cerceveli:hover .buyutecikat {
+    opacity: 1;
+}
+
+/* TESTIMONIALS */
+.musteriAlani {
+    background-image: url(images/testiomnials-background.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.musteriAlani .container {
+    position: relative;
+}
+.yorumKutucuk {
+    border-color: rgba(255, 255, 255, 0.2) !important;
+    background: rgba(255, 255, 255, 0.07) !important;
+}
+.yuvarlakMuteri {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border: 2px solid #f0a500;
+    flex-shrink: 0;
+}
+
+/* HIZMETLER */
+.yuvarlakikon {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+}
+.hizmetc:hover {
+    box-shadow: 0 4px 18px ;
+}
+
+.haberKart:hover {
+    transform: translateY(-4px);
+}
+.haberResmi {
+    height: 200px;
+    object-fit: cover;
+}
+.devamiOku {
+    color: #f0a500;
+    text-decoration: none;
+    font-size: 13px;
+}
+.devamiOku:hover {
+    color: #c98b00;
+    text-decoration: none;
+}
+
+.rakambolum {
+    background-image: url(images/front-page-counter.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    position: relative;
+}
+
+.rakamIci {
+    position: relative;
+}
+.rakamKutusoy h2 {
+    font-size: 52px;
+    font-weight: 900;
+}
+
+.yuvarlakFot {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 4px solid #f0a500;
+}
+.gorevidir {
+    color: #f0a500;
+    font-size: 13px;
+    font-weight: 600;
+}
+.kisiaciklama {
+    font-size: 13px;
+}
+.sosyalIkon {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 2px;
+    margin-right: 2px;
+}
+.sosyalIkon:hover {
+    background-color: #f0a500 !important;
+    border-color: #f0a500 !important;
+    color: #fff !important;
+}
+
+.sosyalIletisim {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+.sosyalSemboller a:hover {
+    background-color: #c98b00 !important;
+}
+.inputAlani {
+    border-radius: 2px;
+    font-size: 14px;
+    border: 1px solid #ddd;
+}
+.inputAlani:focus {
+    border-color: #f0a500;
+    box-shadow: none;
+}
+.gonderButonu {
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 1px;
+    border-radius: 3px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+.altSayfa {
+    background-color: #111;
+}
+.altBaslik {
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+.altListesi a {
+    font-size: 14px;
+}
+.altListesi a:hover {
+    color: #f0a500 !important;
+}
+
+.haberArka {
+    background-color: #2d3748;
+}
+.haberAltYazi {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 15px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.seeBlogDugme {
+    text-transform: none;
+    font-size: 15px;
+    letter-spacing: 0.3px;
+    border-radius: 4px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 28px;
+    padding-right: 28px;
+}
+.haberBaslikRenk {
+    color: #2d3748;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.kahraman,
+.musteriAlani,
+.rakambolum {
+    isolation: isolate;
+}
+
+.buyutecikat {
+    pointer-events: none;
+}
+.buyutecikat a {
+    pointer-events: all;
+}
+.zoos{
+float: left;
+width: 150px !important;
+}
